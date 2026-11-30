@@ -3,273 +3,388 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Semon Raja | Portfolio</title>
+    <title>Semon Raja · Full Stack Developer</title>
+    <meta name="description" content="Semon Raja is a full stack developer at Dollar Technologies in Chennai, building web and Android apps with React, TypeScript, Node.js, Supabase and PostgreSQL.">
+    <meta property="og:title" content="Semon Raja · Full Stack Developer">
+    <meta property="og:description" content="Web and Android apps from design to launch: React, TypeScript, Node.js, Supabase and PostgreSQL.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d0e10" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316171a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23fff'%3ESR%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-<!-- Scroll-up Button -->
-<div class="scroll-up-btn">
-    <i class="fas fa-angle-up"></i>
-</div>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 
-<!-- ===== NAVBAR ===== -->
-<nav class="navbar" id="navbar">
-    <div class="max-width">
-        <div class="logo"><a href="index.html">Portfo<span>lio.</span></a></div>
-        <ul class="menu">
-            <li><a class="active" href="#home">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="skills.html">Skills</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SR</span>Semon Raja</a>
+        <nav aria-label="Primary">
+            <ul class="nav">
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#work">Work</a></li>
+                <li class="nav-optional"><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- Hero -->
+    <section class="hero container" id="top">
+        <p class="status enter"><span class="status-dot" aria-hidden="true"></span>Full Stack Developer at Dollar Technologies · Chennai</p>
+        <h1 class="enter" style="--d:1">Full stack developer building web and mobile apps, end&nbsp;to&nbsp;end.</h1>
+        <p class="lede enter" style="--d:2">I'm Semon Raja. I take apps from design to launch: React and TypeScript front-ends, REST APIs and real-time features, backends on Supabase and PostgreSQL, and Android apps with Capacitor.</p>
+        <div class="actions enter" style="--d:3">
+            <a class="btn btn-primary" href="#work">View my work <span class="arrow arrow-down" aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="icon-link" href="https://github.com/semon-raja" target="_blank" rel="noopener" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a class="icon-link" href="https://www.linkedin.com/in/semon-raja-j-110a99287/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+        </div>
+
+        <!-- Widgets -->
+        <ul class="widgets" aria-label="At a glance">
+            <li class="widget spot enter" style="--d:4">
+                <p class="widget-label"><span class="status-dot" aria-hidden="true"></span>Currently</p>
+                <p class="widget-value">Full Stack Developer</p>
+                <p class="widget-sub">Dollar Technologies · since Oct 2026</p>
+            </li>
+            <li class="widget spot enter" style="--d:5">
+                <p class="widget-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Local time</p>
+                <p class="widget-value"><time id="clock">IST</time></p>
+                <p class="widget-sub">Chennai, India · UTC+5:30</p>
+            </li>
+            <li class="widget spot enter" style="--d:6">
+                <p class="widget-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="14" height="11" rx="2"/><rect x="16" y="9" width="6" height="11" rx="1.5"/><path d="M6 19h6"/></svg>Builds for</p>
+                <p class="widget-value">Web &amp; Android</p>
+                <p class="widget-sub">React · Capacitor · Supabase</p>
+            </li>
+            <li class="widget spot enter" style="--d:7">
+                <p class="widget-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>Previously</p>
+                <p class="widget-value">Full Stack Intern</p>
+                <p class="widget-sub">Kazh.com · Jun – Oct 2026</p>
+            </li>
         </ul>
-        <div class="menu-btn"><i class="fas fa-bars"></i></div>
-    </div>
-</nav>
+    </section>
 
-<!-- ===== HOME ===== -->
-<section class="home" id="home">
-    <div class="max-width">
-        <div class="home-content">
-            <div class="text-1">Hello, my name is</div>
-            <div class="text-2">Semon Raja</div>
-            <div class="text-3">And I'm a <span class="typing"></span></div>
-            <a href="#contact">Hire Me</a>
+    <!-- Tech stack marquee -->
+    <div class="marquee-wrap">
+        <div class="marquee" id="marquee">
+            <ul class="marquee-track" aria-label="Tech stack">
+                <li>React</li><li>TypeScript</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>Capacitor</li><li>Android</li><li>Tailwind CSS</li><li>Vite</li><li>MySQL</li><li>MongoDB</li><li>Java</li><li>REST APIs</li><li>Git</li><li>Vercel</li><li>Sentry</li><li>Figma</li>
+            </ul>
+            <ul class="marquee-track" aria-hidden="true">
+                <li>React</li><li>TypeScript</li><li>Next.js</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>PostgreSQL</li><li>Capacitor</li><li>Android</li><li>Tailwind CSS</li><li>Vite</li><li>MySQL</li><li>MongoDB</li><li>Java</li><li>REST APIs</li><li>Git</li><li>Vercel</li><li>Sentry</li><li>Figma</li>
+            </ul>
         </div>
+        <button class="marquee-toggle" type="button" aria-pressed="false" aria-label="Pause tech stack animation" aria-controls="marquee">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+        </button>
     </div>
-</section>
 
-<!-- ===== ABOUT ===== -->
-<section class="about" id="about">
-    <div class="max-width">
-        <h2 class="title">About Me</h2>
-        <div class="about-content">
-            <div class="column left">
-                <div class="about-img-wrapper">
-                    <img src="images/profile-1.jpeg" alt="Semon Raja">
-                </div>
-            </div>
-            <div class="column right">
-                <div class="text">I'm Semon and I'm a <span>Software Engineer</span></div>
-                <p>I'm Semon Raja, a Computer Science and Engineering graduate specialising in Artificial Intelligence and an aspiring Software Developer. I have hands-on experience in Java, Python, SQL, web development, and AI technologies through internships, projects, and research work. I enjoy building efficient, user-friendly applications and continuously learning new technologies to solve real-world problems.</p>
-                <div class="about-info">
-                    <div class="about-info-item">
-                        <div class="label">Degree</div>
-                        <div class="value">B.E. CSE (AI)</div>
-                    </div>
-                    <div class="about-info-item">
-                        <div class="label">Location</div>
-                        <div class="value">Chennai, India</div>
-                    </div>
-                    <div class="about-info-item">
-                        <div class="label">Email</div>
-                        <div class="value">semonraja4@gmail.com</div>
-                    </div>
-                    <div class="about-info-item">
-                        <div class="label">Status</div>
-                        <div class="value">Open to Work</div>
-                    </div>
-                </div>
-                <a href="#">Download CV</a>
-            </div>
+    <!-- Experience -->
+    <section class="section container" id="experience" aria-labelledby="exp-title">
+        <div class="section-head reveal">
+            <p class="eyebrow">01 · Experience</p>
+            <h2 id="exp-title">Experience</h2>
         </div>
-    </div>
-</section>
 
-<!-- ===== SERVICES ===== -->
-<section class="services" id="services">
-    <div class="max-width">
-        <h2 class="title dark-title">My Services</h2>
-        <div class="services-content">
-            <div class="card">
-                <div class="box">
-                    <i class="fas fa-code"></i>
-                    <div class="text">Web Development</div>
-                    <p>I build responsive and user-friendly websites using HTML, CSS, JavaScript and modern development practices.</p>
+        <ol class="timeline">
+            <li class="job reveal">
+                <div>
+                    <p class="job-date">Oct 2026 – Present</p>
+                    <p class="job-meta">Full-time · Chennai, hybrid</p>
                 </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                    <i class="fas fa-laptop-code"></i>
-                    <div class="text">Software Development</div>
-                    <p>I develop efficient software solutions using Java, Python and SQL to solve real-world problems.</p>
+                <div>
+                    <h3>Full Stack Developer <span class="at">Dollar Technologies</span> <span class="badge">Current</span></h3>
+                    <ul class="bullets">
+                        <li>Build web and mobile apps for clients, from design to launch.</li>
+                        <li>Develop React and TypeScript front-ends with REST APIs and real-time features.</li>
+                        <li>Build backends on Supabase and PostgreSQL, with SQL migrations, Row Level Security and Edge Functions.</li>
+                        <li>Ship Android apps from the same codebase with Capacitor.</li>
+                    </ul>
+                    <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase</li><li>PostgreSQL</li><li>Edge Functions</li><li>Capacitor</li><li>Android</li><li>Firebase Cloud Messaging</li><li>Razorpay</li><li>Google Maps</li><li>Sentry</li><li>Vercel</li></ul>
                 </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                    <i class="fas fa-brain"></i>
-                    <div class="text">AI & Machine Learning</div>
-                    <p>I create AI-based projects and explore machine learning techniques to build intelligent applications.</p>
+            </li>
+            <li class="job reveal">
+                <div>
+                    <p class="job-date">Jun 2026 – Oct 2026</p>
+                    <p class="job-meta">Internship · Remote</p>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
+                <div>
+                    <h3>Full Stack Intern <span class="at">Kazh.com</span></h3>
+                    <ul class="bullets">
+                        <li>Built responsive web applications in Next.js and React, turning Figma designs into reusable components.</li>
+                        <li>Built REST APIs and backend features with Node.js and Express, tested and debugged in Postman.</li>
+                        <li>Used Git and GitHub for version control across full-stack tasks.</li>
+                    </ul>
+                    <ul class="tags"><li>Next.js</li><li>React</li><li>Node.js</li><li>Express</li><li>Postman</li><li>Figma</li></ul>
+                </div>
+            </li>
+            <li class="job reveal">
+                <div>
+                    <p class="job-date">Mar 2024 – Apr 2024</p>
+                </div>
+                <div>
+                    <h3>Full Stack Engineer <span class="at">RepuNEXT LLP</span></h3>
+                    <ul class="bullets">
+                        <li>Developed responsive front-end components in HTML, CSS and JavaScript and integrated them with backend services.</li>
+                        <li>Worked in Agile sprints with Git-based collaboration, debugging and deployment workflows.</li>
+                    </ul>
+                    <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li></ul>
+                </div>
+            </li>
+        </ol>
 
-<!-- ===== SKILLS ===== -->
-<section class="skills" id="skills">
-    <div class="max-width">
-        <h2 class="title">My Skills</h2>
-        <div class="skills-content">
-            <div class="column left">
-                <div class="text">My creative skills & experiences.</div>
-                <p>I am a Computer Science and Engineering graduate specialising in Artificial Intelligence with a strong interest in Software Development. I have practical experience in Java, Python, SQL, Web Development and AI technologies through projects, internships and research work. I enjoy learning new technologies and building efficient applications that solve real-world problems.</p>
-                <a href="#projects">See My Projects</a>
+        <div class="split">
+            <div class="reveal">
+                <h3 class="subhead">Education</h3>
+                <p class="plain"><strong>B.Tech, Computer Science &amp; Engineering (AI/ML)</strong><br>Karunya Institute of Technology and Sciences · 2022 – 2026</p>
             </div>
-            <div class="column right">
-                <div class="bars">
-                    <div class="info"><span>Java</span><span>85%</span></div>
-                    <div class="line java"></div>
-                </div>
-                <div class="bars">
-                    <div class="info"><span>Python</span><span>80%</span></div>
-                    <div class="line python"></div>
-                </div>
-                <div class="bars">
-                    <div class="info"><span>SQL</span><span>85%</span></div>
-                    <div class="line sql"></div>
-                </div>
-                <div class="bars">
-                    <div class="info"><span>HTML</span><span>90%</span></div>
-                    <div class="line html"></div>
-                </div>
-                <div class="bars">
-                    <div class="info"><span>CSS</span><span>85%</span></div>
-                    <div class="line css"></div>
-                </div>
-                <div class="bars">
-                    <div class="info"><span>JavaScript</span><span>70%</span></div>
-                    <div class="line javascript"></div>
-                </div>
+            <div class="reveal" style="--i:1">
+                <h3 class="subhead">Certifications &amp; recognition</h3>
+                <ul class="bullets">
+                    <li>Microsoft Certified: Azure AI Fundamentals (AI-900)</li>
+                    <li>Oral presenter, AICCoNS 2026 (Springer/AIP), University of Wollongong in Dubai</li>
+                    <li>Programming Essentials in Python, Cisco Networking Academy</li>
+                    <li>Java Programming Fundamentals, Infosys Springboard</li>
+                </ul>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ===== PROJECTS ===== -->
-<section class="projects" id="projects">
-    <div class="max-width">
-        <h2 class="title dark-title">My Projects</h2>
-        <div class="carousel owl-carousel">
-            <div class="card">
-                <div class="box">
-                    <img src="images/project1.jpg" alt="Smart Task Manager">
-                    <div class="text">Smart Task Manager</div>
-                    <p>Java desktop application with JDBC and MySQL integration.</p>
+    <!-- Work -->
+    <section class="section container" id="work" aria-labelledby="work-title">
+        <div class="section-head reveal">
+            <p class="eyebrow">02 · Work</p>
+            <h2 id="work-title">Selected work</h2>
+        </div>
+
+        <div class="filter reveal" role="group" aria-label="Filter projects by technology">
+            <button type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+            <button type="button" data-filter="nextjs" aria-pressed="false">Next.js <span class="count"></span></button>
+            <button type="button" data-filter="typescript" aria-pressed="false">TypeScript <span class="count"></span></button>
+            <button type="button" data-filter="tailwind" aria-pressed="false">Tailwind CSS <span class="count"></span></button>
+            <button type="button" data-filter="node" aria-pressed="false">Node.js <span class="count"></span></button>
+            <button type="button" data-filter="java" aria-pressed="false">Java <span class="count"></span></button>
+            <button type="button" data-filter="javascript" aria-pressed="false">JavaScript <span class="count"></span></button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+
+        <div class="work-grid" data-group>
+            <article class="card card-featured spot reveal" data-tags="nextjs typescript tailwind node">
+                <a class="card-media" href="https://employee-management-delta-tan.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/work/empadmin.jpg" alt="" width="1200" height="750" loading="lazy">
+                </a>
+                <div class="card-body">
+                    <h3>EmpAdmin: Employee Management</h3>
+                    <p>Admin dashboard for employee records, attendance tracking, analytics and projects, backed by Node.js REST endpoints (GET, POST, PUT, PATCH) tested with Postman.</p>
+                    <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Node.js</li></ul>
+                    <div class="card-links">
+                        <a href="https://employee-management-delta-tan.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/semon-raja/employee-management" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
                 </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                    <img src="images/project2.jpg" alt="Oral Disease Classification">
-                    <div class="text">Oral Disease Classification</div>
-                    <p>Deep learning project built using TensorFlow and Keras.</p>
+            </article>
+
+            <article class="card spot reveal" style="--i:0" data-tags="nextjs typescript">
+                <a class="card-media" href="https://marketplace-frontend-rho-olive.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/work/market.jpg" alt="" width="1200" height="750" loading="lazy">
+                </a>
+                <div class="card-body">
+                    <h3>LocalMarket</h3>
+                    <p>Marketplace storefront for shopping from local stores, with category browsing, product search and a delivery-location picker.</p>
+                    <ul class="tags"><li>Next.js</li><li>TypeScript</li></ul>
+                    <div class="card-links">
+                        <a href="https://marketplace-frontend-rho-olive.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/semon-raja/marketplace-frontend" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
                 </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                    <img src="images/project3.jpg" alt="Coffee Shop Website">
-                    <div class="text">Coffee Shop Website</div>
-                    <p>Responsive website built using HTML, CSS, JavaScript and Swiper.js.</p>
+            </article>
+
+            <article class="card spot reveal" style="--i:1" data-tags="nextjs typescript">
+                <a class="card-media" href="https://hecs-next-js.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/work/hecs.jpg" alt="" width="1200" height="750" loading="lazy">
+                </a>
+                <div class="card-body">
+                    <h3>HECS</h3>
+                    <p>Multi-page website for a water and wastewater treatment company, covering services, products, projects and careers.</p>
+                    <ul class="tags"><li>Next.js</li><li>TypeScript</li></ul>
+                    <div class="card-links">
+                        <a href="https://hecs-next-js.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/semon-raja/HECS_next.js" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
                 </div>
-            </div>
-            <div class="card">
-                <div class="box">
-                    <img src="images/project4.png" alt="Portfolio Website">
-                    <div class="text">Portfolio Website</div>
-                    <p>Personal responsive portfolio website.</p>
+            </article>
+
+            <article class="card spot reveal" style="--i:0" data-tags="nextjs typescript tailwind">
+                <a class="card-media" href="https://starcenergy.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/work/starc.jpg" alt="" width="1200" height="750" loading="lazy">
+                </a>
+                <div class="card-body">
+                    <h3>Starc Energy</h3>
+                    <p>Website for a solar module distributor and EPC provider, with service, project and product sections.</p>
+                    <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
+                    <div class="card-links">
+                        <a href="https://starcenergy.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/semon-raja/Starc-energy" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
                 </div>
+            </article>
+
+            <article class="card spot reveal" style="--i:1" data-tags="nextjs typescript">
+                <a class="card-media" href="https://gridx-solar-nextjs.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="images/work/gridx.jpg" alt="" width="1200" height="750" loading="lazy">
+                </a>
+                <div class="card-body">
+                    <h3>GridX Solar</h3>
+                    <p>Landing site for a solar solutions company, with a project showcase and impact metrics.</p>
+                    <ul class="tags"><li>Next.js</li><li>TypeScript</li></ul>
+                    <div class="card-links">
+                        <a href="https://gridx-solar-nextjs.vercel.app" target="_blank" rel="noopener">Live site <span class="arrow" aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/semon-raja/gridx-solar-nextjs" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div data-group>
+            <h3 class="subhead reveal">More projects</h3>
+            <ul class="rows">
+                <li class="row reveal" data-tags="python">
+                    <div class="row-main">
+                        <h4>Oral Disease Classification</h4>
+                        <p>Compared five CNN architectures (VGG16, ResNet50, DenseNet121, EfficientNetB0, MobileNetV2) on accuracy, precision, recall and F1, with a Gradio interface for predictions. Presented as a peer-reviewed paper at AICCoNS 2026, University of Wollongong in Dubai.</p>
+                        <ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li></ul>
+                    </div>
+                    <a class="row-link" href="https://github.com/semon-raja/oral-disease-classification" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                </li>
+                <li class="row reveal" data-tags="java">
+                    <div class="row-main">
+                        <h4>Smart Task Manager</h4>
+                        <p>Java desktop app with an OOP architecture, BCrypt authentication, MySQL CRUD over JDBC, and search, sort and CSV export for tasks.</p>
+                        <ul class="tags"><li>Java</li><li>Swing</li><li>JDBC</li><li>MySQL</li></ul>
+                    </div>
+                    <a class="row-link" href="https://github.com/semon-raja/Smart-Task-Manager-Java" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                </li>
+                <li class="row reveal" data-tags="javascript">
+                    <div class="row-main">
+                        <h4>Coffee Shop Website</h4>
+                        <p>Responsive landing page with a menu showcase, testimonials slider and image gallery.</p>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                    </div>
+                    <a class="row-link" href="https://github.com/semon-raja/coffee-shop-website" target="_blank" rel="noopener">Code <span class="arrow" aria-hidden="true">↗</span></a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About + skills -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+        <div class="section-head reveal">
+            <p class="eyebrow">03 · About</p>
+            <h2 id="about-title">About me</h2>
+        </div>
+
+        <div class="about">
+            <img class="portrait reveal" src="images/profile.jpg" alt="Portrait of Semon Raja" width="634" height="900" loading="lazy">
+            <div class="reveal" style="--i:1">
+                <p class="plain">I'm a full stack developer who likes owning a feature end to end: the interface, the API behind it, the database schema and the release on web and Android. At Dollar Technologies I build client apps with React, TypeScript, Supabase and PostgreSQL.</p>
+                <p class="plain">I graduated in 2026 with a B.Tech in Computer Science and Engineering from Karunya Institute of Technology and Sciences, and I'm always up for a good product problem or a new stack to learn.</p>
+
+                <dl class="skills">
+                    <div><dt>Languages</dt><dd>TypeScript, JavaScript, Java, SQL</dd></div>
+                    <div><dt>Frontend</dt><dd>React, Next.js, Vite, Tailwind CSS, HTML, CSS</dd></div>
+                    <div><dt>Backend</dt><dd>Node.js, Express, REST APIs, Supabase Edge Functions</dd></div>
+                    <div><dt>Databases</dt><dd>PostgreSQL, Supabase, MySQL, MongoDB</dd></div>
+                    <div><dt>Mobile</dt><dd>Capacitor, Android</dd></div>
+                    <div><dt>Tools</dt><dd>Git, GitHub, Vercel, Sentry, Postman, Figma</dd></div>
+                </dl>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- ===== CONTACT ===== -->
-<section class="contact" id="contact">
-    <div class="max-width">
-        <h2 class="title">Contact Me</h2>
-        <div class="contact-content">
-            <div class="column left">
-                <div class="text">Get In Touch</div>
-                <p>I'm currently seeking Software Developer opportunities. Feel free to contact me for internships, entry-level roles, collaborations or project discussions.</p>
-                <div class="icons">
-                    <div class="row">
-                        <i class="fas fa-user"></i>
-                        <div class="info">
-                            <div class="head">Name</div>
-                            <div class="sub-title">Semon Raja</div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div class="info">
-                            <div class="head">Address</div>
-                            <div class="sub-title">Chennai, Tamil Nadu, India</div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <i class="fas fa-envelope"></i>
-                        <div class="info">
-                            <div class="head">Email</div>
-                            <div class="sub-title"><a href="mailto:semonraja4@gmail.com">semonraja4@gmail.com</a></div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <i class="fab fa-linkedin"></i>
-                        <div class="info">
-                            <div class="head">LinkedIn</div>
-                            <div class="sub-title"><a href="https://linkedin.com/in/semon-raja" target="_blank">linkedin.com/in/semon-raja</a></div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <i class="fab fa-github"></i>
-                        <div class="info">
-                            <div class="head">GitHub</div>
-                            <div class="sub-title"><a href="https://github.com/semon-raja" target="_blank">github.com/semon-raja</a></div>
-                        </div>
-                    </div>
+    <!-- Contact -->
+    <section class="section container contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-grid">
+            <div class="contact-intro reveal">
+                <p class="eyebrow">04 · Contact</p>
+                <h2 id="contact-title">Let's talk.</h2>
+                <p class="lede">Have a project in mind, an opportunity, or just want to talk shop? Send a message with the form, or email me directly.</p>
+                <a class="email" href="mailto:semonraja4@gmail.com">semonraja4@gmail.com</a>
+                <div class="actions">
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/semon-raja-j-110a99287/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+                    <a class="btn btn-ghost" href="https://github.com/semon-raja" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
                 </div>
             </div>
-            <div class="column right">
-                <div class="text">Message Me</div>
-                <form action="#">
-                    <div class="fields">
-                        <div class="field name">
-                            <input type="text" placeholder="Name" required>
-                        </div>
-                        <div class="field email">
-                            <input type="email" placeholder="Email" required>
-                        </div>
+
+            <form class="form reveal" id="contact-form" style="--i:1" action="mailto:semonraja4@gmail.com" method="post" enctype="text/plain" novalidate>
+                <div class="form-summary" id="form-summary" role="alert" tabindex="-1" aria-labelledby="summary-title" hidden>
+                    <p id="summary-title"><strong>Please fix the following:</strong></p>
+                    <ul></ul>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+                        <p class="field-error" id="name-error"></p>
                     </div>
                     <div class="field">
-                        <input type="text" placeholder="Subject" required>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+                        <p class="field-error" id="email-error"></p>
                     </div>
-                    <div class="field textarea">
-                        <textarea cols="30" rows="10" placeholder="Write your message here..." required></textarea>
-                    </div>
-                    <div class="button">
-                        <button type="submit">Send Message</button>
-                    </div>
-                </form>
-            </div>
-        </div>
-    </div>
-</section>
+                </div>
 
-<!-- ===== FOOTER ===== -->
-<footer>
-    <span>
-        Created By <a href="https://github.com/semon-raja" target="_blank">Semon Raja</a> | &copy; 2026 All rights reserved.
-    </span>
+                <fieldset class="field">
+                    <legend>What's it about?</legend>
+                    <div class="choice-group">
+                        <input type="radio" id="r-job" name="reason" value="Job opportunity" checked><label for="r-job">Job opportunity</label>
+                        <input type="radio" id="r-free" name="reason" value="Freelance project"><label for="r-free">Freelance project</label>
+                        <input type="radio" id="r-collab" name="reason" value="Collaboration"><label for="r-collab">Collaboration</label>
+                        <input type="radio" id="r-other" name="reason" value="Something else"><label for="r-other">Something else</label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <div class="label-row">
+                        <label for="message">Message</label>
+                        <span class="counter" id="message-count" aria-hidden="true">0 / 1000</span>
+                    </div>
+                    <textarea id="message" name="message" rows="5" maxlength="1000" required aria-describedby="message-hint message-error"></textarea>
+                    <p class="field-hint" id="message-hint">A few lines about the role or project is perfect.</p>
+                    <p class="field-error" id="message-error"></p>
+                </div>
+
+                <button class="btn btn-primary btn-submit" type="submit">Send message <span class="arrow arrow-right" aria-hidden="true">→</span></button>
+                <p class="form-result" id="form-result" role="status"></p>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>© 2026 Semon Raja</span>
+        <a href="#top">Back to top <span class="arrow arrow-up" aria-hidden="true">↑</span></a>
+    </div>
 </footer>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-<script src="script.js"></script>
 </body>
 </html>
