@@ -27,6 +27,7 @@ const spy = new IntersectionObserver((entries) => {
     }
 }, { rootMargin: '-45% 0px -50% 0px' });
 navLinks.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+spy.observe(document.getElementById('top')); // back at the hero: clears the highlight
 
 /* ===== Live Chennai clock ===== */
 const clock = document.getElementById('clock');

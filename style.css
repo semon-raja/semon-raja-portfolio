@@ -288,7 +288,15 @@ button:hover .arrow-right { transform: translateX(3px); }
 .timeline { border-top: 1px solid var(--border); }
 .job { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 28px 0; border-bottom: 1px solid var(--border); }
 .job-date { font: 400 13px/1.6 var(--mono); color: var(--faint); padding-top: 3px; }
+.job-meta { margin-top: 4px; font-size: 13px; color: var(--faint); }
 .job h3 { font-size: 18px; }
+.badge {
+    display: inline-flex; align-items: center; gap: 6px; margin-left: 6px; vertical-align: 3px;
+    padding: 4px 8px; border-radius: 999px;
+    font: 500 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ok);
+    border: 1px solid color-mix(in srgb, var(--ok) 40%, transparent);
+    background: color-mix(in srgb, var(--ok) 10%, transparent);
+}
 .at { color: var(--muted); font-weight: 400; }
 .at::before { content: "· "; }
 .bullets { margin-top: 12px; display: grid; gap: 8px; color: var(--muted); font-size: 15px; }
